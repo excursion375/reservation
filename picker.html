@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164a8a">
+  <title>성게 무드등 만들기 예약</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="picker.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="wrap">
+    <p class="eyebrow">11월 28일 · 체험마당</p>
+    <h1 class="title">성게 무드등 만들기 예약</h1>
+    <p class="subtitle">예약 시간에 열리는 회차 중 하나를 선택해 주세요.</p>
+  </div></header>
+
+  <main class="page-width">
+    <section class="summary">
+      <div class="stat"><span>예약 회차</span><strong>20회</strong></div>
+      <div class="stat"><span>회차별 정원</span><strong>5명</strong></div>
+      <div class="stat"><span>남은 자리</span><strong id="totalCapacity">확인 중</strong></div>
+    </section>
+
+    <section class="panel">
+      <h2>예약 정보 입력</h2>
+      <p class="muted">이름을 입력하고 예약할 체험 시간을 선택해 주세요.</p>
+
+      <form id="bookingForm" method="post" target="bookingResult">
+        <div class="field">
+          <label for="name">이름</label>
+          <input id="name" maxlength="30" autocomplete="name" placeholder="이름을 입력해 주세요">
+        </div>
+
+        <input id="bookingName" name="name" type="hidden">
+        <input id="bookingTime" name="time" type="hidden">
+
+        <div class="field">
+          <span class="field-label">체험 시간 선택</span>
+          <p id="windowNotice" class="muted" aria-live="polite">예약 가능 시간을 확인하고 있어요.</p>
+          <div id="schedule" class="schedule-groups"></div>
+        </div>
+
+        <button id="book" class="button primary wide" type="submit" disabled>시간을 선택해 주세요</button>
+      </form>
+
+      <iframe class="result-frame" name="bookingResult" title="예약 접수 결과"></iframe>
+      <p class="notice">예약자 이름은 운영자 Google 스프레드시트에 저장됩니다. 공개 예약 페이지에서는 이름을 볼 수 없습니다.</p>
+    </section>
+    <p class="back-link"><a href="index.html">안내 화면으로 돌아가기</a></p>
+  </main>
+  <footer class="page-width">11월 28일 성게 무드등 만들기 체험마당</footer>
+</body>
+</html>

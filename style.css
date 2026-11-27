@@ -1,0 +1,26 @@
+
+:root{--blue:#235b9f;--navy:#18345d;--gold:#ffd94a;--paper:#f4f7fb;--ink:#202b3b;--muted:#66758a;--line:#dce4ef;--green:#18855b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(120deg,#153b70,#2c67ae);color:#fff;padding:34px 20px 54px}
+.wrap{max-width:920px;margin:auto}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;opacity:.85}.title{font-size:clamp(28px,5vw,42px);margin:8px 0 6px}.subtitle{margin:0;opacity:.9}
+main{max-width:920px;margin:-28px auto 48px;padding:0 16px}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 28px #19365a0b}.stat{padding:16px 18px}.stat-label{font-size:13px;color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:4px;color:var(--navy)}
+.panel{padding:24px;margin-bottom:18px}.panel h2{font-size:20px;margin:0 0 5px}.hint{margin:0 0 18px;color:var(--muted);font-size:14px}.field{display:grid;gap:8px;margin-bottom:18px}label{font-weight:700;font-size:14px}input{height:48px;padding:0 14px;font-size:16px;border:1px solid #bdc9d8;border-radius:10px;width:100%}input:focus{outline:3px solid #235b9f2e;border-color:var(--blue)}
+.groups{display:grid;gap:12px}.group{border:1px solid var(--line);border-radius:12px;overflow:hidden}.group-head{background:#edf3fa;padding:11px 14px;font-weight:750;color:var(--navy);display:flex;justify-content:space-between;gap:10px}.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding:12px}.slot{border:1.5px solid var(--line);border-radius:10px;background:#fff;text-align:left;padding:11px 12px;cursor:pointer;transition:.15s}.slot:hover:not(:disabled){border-color:var(--blue);transform:translateY(-1px)}.slot.selected{border-color:var(--blue);background:#edf5ff;box-shadow:inset 0 0 0 1px var(--blue)}.slot:disabled{background:#f3f4f6;color:#8a94a3;cursor:not-allowed}.slot-time{font-weight:750;display:block}.slot-count{display:block;color:var(--muted);font-size:12px;margin-top:4px}.slot.full .slot-count{color:#a63d3d;font-weight:700}
+button.primary{border:0;border-radius:10px;background:var(--blue);color:#fff;height:50px;padding:0 20px;font-size:16px;font-weight:750;cursor:pointer;width:100%}button.primary:disabled{opacity:.5;cursor:not-allowed}.note{font-size:12px;color:var(--muted);line-height:1.6;margin:12px 0 0}.status{margin-top:14px;padding:12px;border-radius:10px;display:none}.status.ok{display:block;background:#eaf7f0;color:#126b47}.status.error{display:block;background:#fff0ee;color:#9d352d}
+.admin{display:none}.admin.visible{display:block}.admin-tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.secondary{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;cursor:pointer;font-weight:650}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted)}.empty{color:var(--muted);padding:14px 0}
+footer{max-width:920px;margin:0 auto 28px;padding:0 16px;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:620px){.summary{gap:8px}.stat{padding:12px}.stat strong{font-size:18px}.panel{padding:18px}.slots{grid-template-columns:repeat(2,minmax(0,1fr))}.group-head{font-size:14px}}
+
+
+/* 안내 화면 */
+.wrap{max-width:920px;margin:auto}
+header{padding:34px 20px 54px;background:linear-gradient(120deg,#153b70,#2c67ae);color:#fff}
+.title{font-size:clamp(28px,5vw,42px);margin:8px 0 6px}
+.subtitle{margin:0;opacity:.9}
+main{max-width:920px;margin:-28px auto 48px;padding:0 16px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 8px 28px #19365a0b}
+.primary-link{display:inline-block;margin-top:8px;padding:12px 18px;border-radius:10px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
+.notice{margin-top:14px;padding:12px;border-radius:9px;background:#fff5da;color:#735312;font-size:13px;line-height:1.6}
+@media(max-width:620px){.panel{padding:18px}}
+
+.result-frame{display:block;width:100%;height:70px;margin-top:10px;border:0}
